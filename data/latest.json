@@ -1,8 +1,8 @@
 {
-  "as_of_utc": "2026-12-06T08:41:37Z",
-  "as_of_local": "2026-12-06 16:41 HKT",
+  "as_of_utc": "2026-12-07T09:40:36Z",
+  "as_of_local": "2026-12-07 17:40 HKT",
   "is_sample": false,
-  "data_source_note": "Refreshed 2026-12-06 via incognito headless Chromium. Syfe rates pulled DIRECT from product page (8/8 verified). Competitor rates pulled from StashAway HK aggregator HKD (30 Nov 2026) + USD (30 Nov 2026). Direct-scraping per provider is on the roadmap but most virtual banks publish rates only via their apps.",
+  "data_source_note": "Refreshed 2026-12-07 via incognito headless Chromium. Syfe rates pulled DIRECT from product page (8/8 verified). Competitor rates pulled from StashAway HK aggregator HKD (07 Dec 2026) + USD (07 Dec 2026). Direct-scraping per provider is on the roadmap but most virtual banks publish rates only via their apps.",
   "primary_sources": [
     {
       "name": "Syfe Cash+ Fixed",
@@ -165,9 +165,9 @@
       "promo": true,
       "new_money_only": true,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -182,9 +182,9 @@
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "hsbc",
@@ -198,9 +198,9 @@
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "hsbc",
@@ -208,15 +208,15 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "6M",
-      "apy_pct": 3.2,
+      "apy_pct": 3.3,
       "tier_min_ccy": 2000,
       "promo": true,
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "hsbc",
@@ -229,10 +229,10 @@
       "promo": true,
       "new_money_only": true,
       "product_type": "td",
-      "fetch_status": "stale",
-      "verified_at": "2026-11-08",
+      "fetch_status": "ok",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 2 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bochk",
@@ -246,9 +246,9 @@
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bochk",
@@ -262,9 +262,9 @@
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bochk",
@@ -278,9 +278,9 @@
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bochk",
@@ -294,9 +294,9 @@
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "standard_chartered",
@@ -310,9 +310,9 @@
       "online_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "standard_chartered",
@@ -326,9 +326,9 @@
       "online_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "standard_chartered",
@@ -342,9 +342,9 @@
       "online_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "standard_chartered",
@@ -358,9 +358,9 @@
       "online_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "standard_chartered",
@@ -374,9 +374,9 @@
       "online_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "icbc_asia",
@@ -388,9 +388,9 @@
       "tier_min_ccy": 3000000,
       "promo": true,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -403,9 +403,9 @@
       "tier_min_ccy": 3000000,
       "promo": true,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -419,9 +419,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "icbc_asia",
@@ -434,9 +434,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "icbc_asia",
@@ -449,9 +449,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "icbc_asia",
@@ -464,9 +464,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "icbc_asia",
@@ -479,9 +479,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "icbc_asia",
@@ -494,9 +494,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "china_citic",
@@ -509,9 +509,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "china_citic",
@@ -524,9 +524,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "china_citic",
@@ -539,9 +539,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "china_citic",
@@ -554,9 +554,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fubon_hk",
@@ -564,14 +564,14 @@
       "category": "traditional_bank",
       "currency": "HKD",
       "tenor": "1M",
-      "apy_pct": 2.55,
+      "apy_pct": 2.9,
       "tier_min_ccy": 500000,
       "promo": true,
       "new_money_only": true,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -580,15 +580,15 @@
       "category": "traditional_bank",
       "currency": "HKD",
       "tenor": "3M",
-      "apy_pct": 3.0,
+      "apy_pct": 3.1,
       "tier_min_ccy": 500000,
       "promo": true,
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fubon_hk",
@@ -596,14 +596,14 @@
       "category": "traditional_bank",
       "currency": "HKD",
       "tenor": "6M",
-      "apy_pct": 3.15,
+      "apy_pct": 3.3,
       "tier_min_ccy": 500000,
       "promo": true,
       "new_money_only": true,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -612,14 +612,14 @@
       "category": "traditional_bank",
       "currency": "HKD",
       "tenor": "12M",
-      "apy_pct": 3.3,
+      "apy_pct": 3.45,
       "tier_min_ccy": 500000,
       "promo": true,
       "new_money_only": true,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -633,9 +633,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "hang_seng",
@@ -648,9 +648,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "hang_seng",
@@ -663,9 +663,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "hang_seng",
@@ -678,9 +678,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bea",
@@ -693,9 +693,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bea",
@@ -708,9 +708,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bea",
@@ -723,9 +723,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "ccb_asia",
@@ -837,14 +837,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "3M",
-      "apy_pct": 3.8,
+      "apy_pct": 3.9,
       "tier_min_ccy": 6000,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "dbs_hk",
@@ -852,14 +852,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "12M",
-      "apy_pct": 3.5,
+      "apy_pct": 3.7,
       "tier_min_ccy": 6000,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "nanyang_commercial",
@@ -872,9 +872,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "nanyang_commercial",
@@ -887,9 +887,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "nanyang_commercial",
@@ -902,9 +902,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "nanyang_commercial",
@@ -917,9 +917,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "public_bank_hk",
@@ -927,13 +927,13 @@
       "category": "traditional_bank",
       "currency": "HKD",
       "tenor": "1M",
-      "apy_pct": 2.6,
+      "apy_pct": 2.7,
       "tier_min_ccy": 500000,
       "promo": true,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -947,9 +947,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "public_bank_hk",
@@ -957,14 +957,14 @@
       "category": "traditional_bank",
       "currency": "HKD",
       "tenor": "6M",
-      "apy_pct": 3.1,
+      "apy_pct": 3.2,
       "tier_min_ccy": 500000,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "public_bank_hk",
@@ -972,14 +972,14 @@
       "category": "traditional_bank",
       "currency": "HKD",
       "tenor": "12M",
-      "apy_pct": 3.35,
+      "apy_pct": 3.45,
       "tier_min_ccy": 500000,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "shanghai_commercial",
@@ -992,9 +992,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "shanghai_commercial",
@@ -1002,14 +1002,14 @@
       "category": "traditional_bank",
       "currency": "HKD",
       "tenor": "3M",
-      "apy_pct": 2.83,
+      "apy_pct": 2.93,
       "tier_min_ccy": 1000,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "shanghai_commercial",
@@ -1022,9 +1022,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "shanghai_commercial",
@@ -1037,9 +1037,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "cmb_wing_lung",
@@ -1052,9 +1052,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "cmb_wing_lung",
@@ -1067,9 +1067,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "cmb_wing_lung",
@@ -1082,9 +1082,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "cmb_wing_lung",
@@ -1097,9 +1097,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fusion",
@@ -1112,9 +1112,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fusion",
@@ -1126,9 +1126,9 @@
       "tier_min_ccy": 1,
       "promo": false,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -1142,9 +1142,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fusion",
@@ -1157,9 +1157,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fusion",
@@ -1172,9 +1172,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fusion",
@@ -1187,9 +1187,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fusion",
@@ -1197,14 +1197,14 @@
       "category": "virtual_bank",
       "currency": "USD",
       "tenor": "12M",
-      "apy_pct": 3.8,
+      "apy_pct": 3.6,
       "tier_min_ccy": 1,
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "welab",
@@ -1232,9 +1232,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "welab",
@@ -1246,9 +1246,9 @@
       "tier_min_ccy": 10,
       "promo": false,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -1262,9 +1262,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "airstar",
@@ -1337,9 +1337,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "za_bank",
@@ -1352,9 +1352,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "za_bank",
@@ -1367,9 +1367,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "za_bank",
@@ -1382,9 +1382,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "mox",
@@ -1397,9 +1397,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "mox",
@@ -1412,9 +1412,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "mox",
@@ -1427,9 +1427,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "mox",
@@ -1443,9 +1443,9 @@
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "mox",
@@ -1459,9 +1459,9 @@
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "mox",
@@ -1475,9 +1475,9 @@
       "new_money_only": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "livi",
@@ -1489,9 +1489,9 @@
       "tier_min_ccy": 50000,
       "promo": false,
       "product_type": "td",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap.",
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap.",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback"
     },
     {
@@ -1505,9 +1505,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "livi",
@@ -1520,9 +1520,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "livi",
@@ -1535,9 +1535,9 @@
       "promo": false,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK HKD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK HKD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "standard_chartered",
@@ -1550,9 +1550,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fubon_hk",
@@ -1565,9 +1565,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fubon_hk",
@@ -1580,9 +1580,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fubon_hk",
@@ -1595,9 +1595,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fubon_hk",
@@ -1610,9 +1610,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bea",
@@ -1625,9 +1625,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bea",
@@ -1640,9 +1640,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "bea",
@@ -1655,9 +1655,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "fusion",
@@ -1670,9 +1670,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "airstar",
@@ -1745,9 +1745,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "shanghai_commercial",
@@ -1760,9 +1760,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "shanghai_commercial",
@@ -1770,14 +1770,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "6M",
-      "apy_pct": 3.95,
+      "apy_pct": 4.0,
       "tier_min_ccy": 10000,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "shanghai_commercial",
@@ -1785,14 +1785,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "12M",
-      "apy_pct": 4.0,
+      "apy_pct": 4.05,
       "tier_min_ccy": 10000,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "public_bank_hk",
@@ -1800,14 +1800,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "1M",
-      "apy_pct": 3.6,
+      "apy_pct": 3.75,
       "tier_min_ccy": 0,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "public_bank_hk",
@@ -1815,14 +1815,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "3M",
-      "apy_pct": 4.15,
+      "apy_pct": 4.25,
       "tier_min_ccy": 0,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "public_bank_hk",
@@ -1830,14 +1830,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "6M",
-      "apy_pct": 4.25,
+      "apy_pct": 4.3,
       "tier_min_ccy": 0,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "public_bank_hk",
@@ -1845,14 +1845,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "12M",
-      "apy_pct": 4.3,
+      "apy_pct": 4.35,
       "tier_min_ccy": 0,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "nanyang_commercial",
@@ -1865,9 +1865,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "nanyang_commercial",
@@ -1880,9 +1880,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "nanyang_commercial",
@@ -1895,9 +1895,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "nanyang_commercial",
@@ -1910,9 +1910,9 @@
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "dbs_hk",
@@ -1920,14 +1920,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "1M",
-      "apy_pct": 3.3,
+      "apy_pct": 3.0,
       "tier_min_ccy": 6000,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     },
     {
       "provider_id": "dbs_hk",
@@ -1935,14 +1935,14 @@
       "category": "traditional_bank",
       "currency": "USD",
       "tenor": "6M",
-      "apy_pct": 3.75,
+      "apy_pct": 3.9,
       "tier_min_ccy": 6000,
       "promo": true,
       "product_type": "td",
       "fetch_status": "ok",
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-07",
       "verified_by": "stashaway_fallback",
-      "notes": "Aggregator fallback (StashAway HK USD, as of 30 Nov 2026). Direct-scraping this provider is on the roadmap."
+      "notes": "Aggregator fallback (StashAway HK USD, as of 07 Dec 2026). Direct-scraping this provider is on the roadmap."
     }
   ]
 }
